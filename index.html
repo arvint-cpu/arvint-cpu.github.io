@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="Arvin Thayaparan, engineering student at Queen’s University. Explore my hardware and software projects, from a colour-reading safe to Python games.">
+  <meta property="og:title" content="Arvin Thayaparan — Engineering Portfolio">
+  <meta property="og:description" content="I study engineering at Queen’s University. Try my colour-reading safe, test a pump and explore my Python projects.">
+  <meta property="og:type" content="website">
+  <title>Arvin Thayaparan — Engineering Portfolio</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="heading.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="terminal.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body id="home">
+  <svg class="definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.55v-2.14c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.1 11.1 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.16c0 .3.21.67.79.55A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.9 1.5H3.1c-.9 0-1.6.7-1.6 1.6v17.8c0 .9.7 1.6 1.6 1.6h17.8c.9 0 1.6-.7 1.6-1.6V3.1c0-.9-.7-1.6-1.6-1.6ZM7.75 19.4H4.6V9.35h3.15ZM6.18 7.96a1.82 1.82 0 1 1 0-3.64 1.82 1.82 0 0 1 0 3.64ZM19.4 19.4h-3.13v-4.89c0-1.17-.02-2.67-1.62-2.67-1.63 0-1.88 1.27-1.88 2.58v4.98H9.65V9.35h3v1.37h.04c.42-.8 1.44-1.64 2.96-1.64 3.17 0 3.75 2.08 3.75 4.8Z"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z M14 2v6h6 M8 12h8 M8 16h6"/></symbol>
+    <symbol id="grid" viewBox="0 0 18 18"><g stroke="none" fill="currentColor"><rect x="1" y="1" width="7" height="7" rx="1.6"/><rect x="10" y="1" width="7" height="7" rx="1.6"/><rect x="1" y="10" width="7" height="7" rx="1.6"/><rect x="10" y="10" width="7" height="7" rx="1.6"/></g></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2.5 9h19M2.5 15h19"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 4v-1H5a2 2 0 0 0-2 2v10h1"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5.5 4.4a1 1 0 0 1 1.5-.87l13 7.6a1 1 0 0 1 0 1.74L7 20.47a1 1 0 0 1-1.5-.87z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  </svg>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="#home" aria-label="Arvin Thayaparan, home"><img src="mark.svg" width="56" height="36" alt=""></a>
+      <div class="links" id="navigation">
+        <a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </div>
+      <a class="resume" href="Arvin_Thayaparan_Resume.pdf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Résumé</a>
+      <button class="menu" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="name">
+      <div class="intro">
+        <span class="hi hand">Hey, I’m</span>
+        <h1 id="name">Arvin<br>Thayaparan<span>.</span></h1>
+        <p class="lead">Engineering student at <strong>Queen’s University</strong>. <br>I like writing code that makes things move.</p>
+        <div class="actions">
+          <a class="primary" href="#projects">View projects</a>
+          <div class="social">
+            <a href="https://github.com/arvint-cpu" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+            <a href="https://www.linkedin.com/in/arvinthayaparan/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+            <a href="mailto:arvinthayaparan@gmail.com" aria-label="Email Arvin"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="desk">
+        <button class="computer" aria-label="Change the computer’s expression">
+          <img src="terminal.webp" width="1254" height="1254" fetchpriority="high" alt="An ink drawing of a desktop computer with a friendly pixel face" draggable="false">
+          <span class="tube" aria-hidden="true"><span class="pixels"></span></span>
+        </button>
+        <span class="hand note" aria-hidden="true"><span class="click-label">click me!</span>
+            <svg viewBox="0 0 99 61" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6c6 21 40 32 47 15 6-14-19-10-13 9 6 20 35 23 54 10M78 38q10 2 16 1-7 8-10 15"/></svg>
+        </span>
+      </div>
+    </section>
+    <section id="projects" class="wrap section">
+      <h2>Selected projects<span>.</span></h2>
+      <div class="work">
+        <article class="active">
+          <h3><button aria-expanded="true" aria-controls="safe" id="safe-title">Smart Safe</button></h3>
+          <div id="safe" class="case" role="region" aria-labelledby="safe-title">
+            <div class="details">
+              <p>I brought a safe to my school fair. Even with the right PIN, you still need the right colour card to get in.</p>
+              <p>The sensor can disagree with itself, so I wrote the Arduino code to take seven readings and go with the most common colour. A tie keeps the latch shut.</p>
+              <div class="tech">Python · Raspberry Pi · Arduino C++</div>
+              <div class="sources">
+                <a href="https://youtu.be/MBJlZZYcRKk" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>Watch demo</a>
+                <a href="https://github.com/arvint-cpu/smart-safe-security-system" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Source code</a>
+              </div>
+            </div>
+            <div class="bench">
+              <div class="art" aria-hidden="true"></div>
+              <div class="experiment">
+                <h4>PIN accepted. Try a keycard.</h4>
+                <div class="keys" role="group" aria-label="Card readings">
+                  <button data-scan="green" aria-pressed="true">Green</button>
+                  <button data-scan="red" aria-pressed="false">Red</button>
+                  <button data-scan="blue" aria-pressed="false">Blue</button>
+                  <button data-scan="tie" aria-pressed="false">Mixed</button>
+                </div>
+                <div class="reading"><span class="samples" aria-hidden="true"></span><output id="verdict"></output></div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article>
+          <h3><button aria-expanded="false" aria-controls="water" id="water-title">Water pre-treatment</button></h3>
+          <div id="water" class="case" role="region" aria-labelledby="water-title" hidden>
+            <div class="details">
+              <p>My engineering team needed to move 250 mL of water in four minutes. Our pump would come up 58 mL short.</p>
+              <p>I worked out the timing, wrote the Arduino controls for the buttons and OLED display, and added a five-second delay so the dispenser could finish its job.</p>
+              <div class="tech">Arduino C++ · OLED · Peristaltic pump</div>
+            </div>
+            <div class="bench">
+              <div class="art" aria-hidden="true"></div>
+              <div class="experiment">
+                <h4><label for="seconds">Pump time at 48 mL/min</label><span id="timer"></span></h4>
+                <input type="range" id="seconds" min="0" max="360" value="240">
+                <output id="volume" for="seconds"></output>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article>
+          <h3><button aria-expanded="false" aria-controls="cards" id="cards-title">Blackjack</button></h3>
+          <div id="cards" class="case" role="region" aria-labelledby="cards-title" hidden>
+            <div class="details">
+              <p>One hand of blackjack is pretty straightforward. Then you let someone play three hands at once and split a pair.</p>
+              <p>I kept each hand’s cards and bet separate, and made the game recalculate the value of an ace after each draw.</p>
+              <div class="tech">Python · Tkinter</div>
+              <div class="sources"><a href="https://github.com/arvint-cpu/BlackJack-on-Python" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Source code</a></div>
+            </div>
+            <div class="bench">
+              <div class="art" aria-hidden="true"></div>
+              <div class="experiment">
+                <h4>You have an ace and a six. Draw a card.</h4>
+                <div class="keys" role="group" aria-label="Choose a third card">
+                  <button data-card="3" aria-pressed="false">3 ♣</button>
+                  <button data-card="4" aria-pressed="true">4 ♥</button>
+                  <button data-card="7" aria-pressed="false">7 ♠</button>
+                  <button data-card="10" aria-pressed="false">10 ♦</button>
+                </div>
+                <output id="hand"></output>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article>
+          <h3><button aria-expanded="false" aria-controls="mines" id="mines-title">Mines Strategy Simulator</button></h3>
+          <div id="mines" class="case" role="region" aria-labelledby="mines-title" hidden>
+            <div class="details">
+              <p>How much does one more click change your odds of hitting a mine?</p>
+              <p>I built a simulator where you can adjust the mine count and compare strategies across rounds. Try a 25-tile board with five hidden mines here.</p>
+              <div class="tech">Python · Tkinter</div>
+              <div class="sources"><a href="https://github.com/arvint-cpu/mines-strategy-simulator" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Source code</a></div>
+            </div>
+            <div class="bench">
+              <div class="art" aria-hidden="true"></div>
+              <div class="experiment">
+                <h4><label for="count">Tiles to uncover</label><span id="tile-count"></span></h4>
+                <input type="range" id="count" min="1" max="21" value="3">
+                <output id="odds" for="count"></output>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="wrap section">
+      <div>
+        <h2>About me<span>.</span></h2>
+        <p>I’m in my first year of engineering at Queen’s in Kingston, Ontario. I’ve been writing Python and C for years, and lately I’ve been spending more time with sensors, motors and a lot of jumper wires.</p>
+        <p>My favourite part of a hackathon is going from arguing over a slide at 4 a.m. to feeling like we’ve built the greatest thing on Earth at 5. I want to beat the team across the room, then go ask them how they did it.</p>
+      </div>
+      <dl>
+        <dt>Computer Science &amp; Robotics</dt>
+        <dd>I was president of my high school’s Computer Science Club and led software development on the Robotics Club executive team.</dd>
+        <dt>The Knowledge Society</dt>
+        <dd>I built and tested language models at TKS and competed in a team hackathon.</dd>
+        <dt>Off the keyboard</dt>
+        <dd>I started a wrestling club at school. It grew to over 50 active members.</dd>
+      </dl>
+    </section>
+    <section id="contact" class="wrap section">
+      <span class="hand">Got a project in mind?</span>
+      <h2>Get in touch<span>.</span></h2>
+      <div class="email">
+        <a href="mailto:arvinthayaparan@gmail.com">arvinthayaparan@gmail.com</a>
+        <button class="copy" aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+        <span role="status"></span>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="clock"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Kingston, ON <time></time></div>
+    <div><a href="https://github.com/arvint-cpu" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/arvinthayaparan/" target="_blank" rel="noopener">LinkedIn</a><a href="#home">Back to top</a></div>
+  </footer>
+</body>
+</html>
